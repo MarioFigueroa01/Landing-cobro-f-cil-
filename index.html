@@ -318,7 +318,7 @@ footer{padding:30px 0;text-align:center;color:var(--mut);font-size:14px}
   <div class="head"><h2>Preguntas frecuentes</h2></div>
   <details><summary>¿Cuánto cuesta?</summary><p><span data-price>$12.000</span> por mes hasta cancelar<span data-usd></span>, todo incluido. No hay planes ni costos extra.</p></details>
   <details><summary>¿Puedo ver cómo es antes de comprar?</summary><p>Sí. Tocá "Ver la demo": se abre la app con datos de ejemplo (alumnos y cuotas) para que la mires sin registrarte.</p></details>
-  <details><summary>¿Cómo pago?</summary><p>Con Mercado Pago o transferencia, Escribime por WhatsApp y te paso los datos. Apenas veo tu pago, activo tu cuenta.</p></details>
+  <details><summary>¿Cómo pago?</summary><p>Con Mercado Pago o transferencia. Escribime por WhatsApp y te paso los datos. Apenas veo tu pago, activo tu cuenta.</p></details>
   <details><summary>¿Funciona en iPhone y en Android?</summary><p>Sí. Se abre desde el navegador del celular, sin instalar nada.</p></details>
   <details><summary>¿Cómo cancelo?</summary><p>Escribime por WhatsApp y lo das de baja cuando quieras. Tus datos quedan guardados por si volvés.</p></details>
  </div>
@@ -367,7 +367,7 @@ function paint(){
   document.querySelectorAll("[data-go]").forEach(a=>{a.href="https://wa.me/"+CFG.WA+"?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener"});
 }
 sel.onchange=()=>{cc=sel.value;try{localStorage.setItem("cf_country",cc)}catch(e){}paint()};
-document.querySelectorAll("[data-demo]").forEach(a=>{a.href=CFG.APP_URL+"/";a.target="_blank";a.rel="noopener"});
+document.querySelectorAll("[data-demo]").forEach(a=>{a.href=CFG.APP_URL+"/#demo";a.target="_blank";a.rel="noopener"});
 paint();
 const bar=document.getElementById("bar");
 const onS=()=>bar.classList.toggle("on",window.scrollY>520);
